@@ -15,16 +15,16 @@
     "user_agent": "JobAggregatorBot/1.0 (personal use)"
   },
   "filters": {
-    "keywords": ["백엔드", "Python"],
-    "exclude_keywords": [],
-    "conditional_keywords": [],
-    "conditional_keywords_min_revenue_eok": 0,
-    "regions": ["서울", "경기"],
-    "career_levels": ["신입", "경력무관"],
-    "career_level_exempt_sources": [],
-    "min_experience_years": 0,
-    "exclude_junior_titles": false,
-    "min_salary_manwon": 0
+    "keywords": ["구매", "Procurement", "SCM", "Supply Chain", "수입", "통관", "무역", "물류", "Operations", "생산관리", "원가", "공급망"],
+    "exclude_keywords": ["수입차", "정비", "판금", "자동차정비", "카센터", "계약직"],
+    "conditional_keywords": ["해외영업", "수출"],
+    "conditional_keywords_min_revenue_eok": 400,
+    "regions": ["서울", "성남", "분당", "판교", "수원"],
+    "career_levels": ["경력", "경력무관"],
+    "career_level_exempt_sources": ["peoplenjob"],
+    "min_experience_years": 5,
+    "exclude_junior_titles": true,
+    "min_salary_manwon": 8000
   },
   "db_path": "data/jobs.db",
   "dart_api_key": ""
